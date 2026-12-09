@@ -1,0 +1,3 @@
+<resources>
+    <string name="service_description">Kavach safety checks. Reads supported visible screen text after both people agree. If agreed, text and optional screen images go to a cloud AI provider. If both people enable scrolling reminders, observes repeated scrolling to suggest breaks. Parents receive generic summaries only, without app names or raw scroll counts. Password fields and protected screens are excluded. Monitoring is visible and can be disabled here.</string>
+</resources>
