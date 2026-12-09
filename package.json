@@ -1,0 +1,20 @@
+{
+  "name": "kavach-safety-pilot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.mjs",
+    "dev": "node --watch server/index.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "evaluate": "node ml/evaluate.mjs",
+    "check": "node --check server/index.mjs && node --check server/accounts.mjs && node --check server/migrations.mjs && node --check server/analyzer.mjs && node --check web/app.js",
+    "android:build": "bash scripts/build-android.sh",
+    "android:sync": "node scripts/sync-android.mjs",
+    "agents": "node scripts/agents/run.mjs",
+    "agents:test": "node --test tests/agents.test.mjs",
+    "agents:loop": "node scripts/agents/session.mjs",
+    "agents:stop": "node scripts/agents/session.mjs --stop"
+  },
+  "engines": { "node": ">=22.13" }
+}
