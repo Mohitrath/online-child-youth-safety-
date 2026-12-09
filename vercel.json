@@ -1,4 +1,5 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "outputDirectory": "web"
+  "outputDirectory": "web",
+  "buildCommand": "sed -i 's/<html /<html data-example-only /' web/index.html"
 }
